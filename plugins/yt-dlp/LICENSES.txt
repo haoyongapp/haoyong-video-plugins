@@ -1,0 +1,15 @@
+This plugin packages two programs made by others, unchanged, as their projects released them.
+
+yt-dlp.exe
+  yt-dlp 2026.11.23, from https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23
+  yt-dlp's own code is released under the Unlicense. The released executable also contains
+  code under other licences, and as a whole is licensed under the GNU General Public License,
+  version 3 or later: https://www.gnu.org/licenses/gpl-3.0.html
+  Source and the licences of everything inside it:
+  https://github.com/yt-dlp/yt-dlp and https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt
+
+deno.exe
+  Deno 2.9.8, from https://github.com/denoland/deno/releases/tag/v2.9.8
+  MIT License: https://github.com/denoland/deno/blob/main/LICENSE.md
+
+plugin.json is by Haoyong, under the MIT License.

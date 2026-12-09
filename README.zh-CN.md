@@ -14,11 +14,18 @@
 
 ## 插件
 
-暂时没有。
+| 插件 | 能打开 | 作者 | 源码 |
+|---|---|---|---|
+| YouTube (yt-dlp) | YouTube 链接 | yt-dlp 贡献者；由好用打包 | [plugins/yt-dlp](plugins/yt-dlp) |
+| 哔哩哔哩 | bilibili.com 的视频和直播间，带弹幕 | 好用 | [plugins/bilibili](plugins/bilibili) |
+| 抖音 | douyin.com 的视频和直播间 | 好用 | [plugins/douyin](plugins/douyin) |
+| 网页视频 | 其他插件不负责的网页里的视频 | 好用 | [plugins/web-video](plugins/web-video) |
+
+在[插件页](https://video.haoyong.app/plugins/)下载。
 
 ## 安装
 
-1. 从 [Releases](../../releases) 下载插件的 `.zip`。
+1. 从[插件页](https://video.haoyong.app/plugins/)下载插件的 `.zip`。
 2. 在好用视频里打开 设置 › 插件，选择“从文件安装…”，选中这个文件。
 3. 按 Ctrl+U（打开网址），输入这个网站的视频链接。
 

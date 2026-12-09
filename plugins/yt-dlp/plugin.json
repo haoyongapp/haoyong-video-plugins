@@ -1,0 +1,14 @@
+{
+  "id": "yt-dlp",
+  "name": "yt-dlp",
+  "version": "2026.11.23",
+  "author": "yt-dlp contributors; packaged by Haoyong",
+  "description": "Opens YouTube links with yt-dlp and Deno. Not affiliated with YouTube.",
+  "homepage": "https://github.com/yt-dlp/yt-dlp",
+  "resolver": {
+    "sites": ["youtube.com", "youtu.be", "youtube-nocookie.com"],
+    "command": "yt-dlp.exe",
+    "args": ["-J", "--no-playlist", "--no-warnings", "-f", "bv*[height<=?2160][vcodec!^=av01][protocol=https]+ba[protocol=https]/bv*[height<=?2160][protocol=https]+ba[protocol=https]/bv*[height<=?2160][vcodec!^=av01]+ba/b", "{url}"],
+    "timeout": 90
+  }
+}

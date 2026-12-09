@@ -1,0 +1,36 @@
+{
+  "id": "douyin",
+  "name": "Douyin 抖音",
+  "version": "0.5.0",
+  "author": "Haoyong",
+  "description": "Opens douyin.com videos, v.douyin.com links and live.douyin.com live rooms (with their comments as danmaku), and lists For You videos, live rooms and who you follow (the sidebar's Discover tab; Swipe in the toolbox to flick through them). Opens Douyin's own pages in Microsoft Edge, out of sight, and reads what they receive. Sign in (Settings › Plugins › Sign In…) in a window it opens, with the Douyin app's QR code, to see who you follow and open each one's videos. Not affiliated with Douyin.",
+  "homepage": "https://www.douyin.com",
+  "resolver": {
+    "sites": ["douyin.com", "iesdouyin.com"],
+    "command": "douyin.exe",
+    "args": ["{url}"],
+    "timeout": 60
+  },
+  "signin": {
+    "args": ["--sign-in"],
+    "timeout": 300
+  },
+  "live_danmaku": {
+    "args": ["--live-danmaku", "{url}"]
+  },
+  "feeds": {
+    "args": ["--feed", "{feed}", "{cursor}"],
+    "request": ["--request"],
+    "lists": { "args": ["--lists"] },
+    "search": {
+      "args": ["--search", "{query}", "{cursor}"],
+      "hint": { "en": "Search Douyin", "de": "Douyin durchsuchen", "es": "Buscar en Douyin", "fr": "Rechercher sur Douyin", "ja": "Douyin を検索", "ko": "Douyin 검색", "pt": "Pesquisar no Douyin", "ru": "Поиск в Douyin", "zh-Hans": "搜索抖音", "zh-Hant": "搜尋抖音" }
+    },
+    "timeout": 120,
+    "list": [
+      { "id": "recommend", "title": { "en": "For You", "de": "Für dich", "es": "Para ti", "fr": "Pour toi", "ja": "おすすめ", "ko": "추천", "pt": "Para você", "ru": "Рекомендации", "zh-Hans": "推荐", "zh-Hant": "推薦" } },
+      { "id": "following", "signin": true, "title": { "en": "Following", "de": "Gefolgt", "es": "Siguiendo", "fr": "Abonnements", "ja": "フォロー中", "ko": "팔로잉", "pt": "Seguindo", "ru": "Подписки", "zh-Hans": "关注", "zh-Hant": "關注" } },
+      { "id": "live", "title": { "en": "Live", "de": "Live", "es": "En directo", "fr": "En direct", "ja": "ライブ", "ko": "라이브", "pt": "Ao vivo", "ru": "Эфиры", "zh-Hans": "直播", "zh-Hant": "直播" } }
+    ]
+  }
+}

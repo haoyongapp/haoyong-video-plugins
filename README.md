@@ -20,11 +20,18 @@ terms when you use one.
 
 ## Plugins
 
-None yet.
+| Plugin | Opens | Author | Source |
+|---|---|---|---|
+| YouTube (yt-dlp) | YouTube links | yt-dlp contributors; packaged by Haoyong | [plugins/yt-dlp](plugins/yt-dlp) |
+| Bilibili | bilibili.com videos and live rooms, with danmaku | Haoyong | [plugins/bilibili](plugins/bilibili) |
+| Douyin | douyin.com videos and live rooms | Haoyong | [plugins/douyin](plugins/douyin) |
+| Web Video | The video on web pages no other plugin is for | Haoyong | [plugins/web-video](plugins/web-video) |
+
+Download them from the [Plugins page](https://video.haoyong.app/en/plugins/).
 
 ## Install
 
-1. Download the plugin's `.zip` from [Releases](../../releases).
+1. Download the plugin's `.zip` from the [Plugins page](https://video.haoyong.app/en/plugins/).
 2. In Haoyong Video, open Settings › Plugins, choose Install from File… and pick the file.
 3. Press Ctrl+U (Open URL) and enter a video link from that website.
 

@@ -1,0 +1,30 @@
+﻿{
+  "id": "bilibili",
+  "name": "Bilibili",
+  "version": "0.4.0",
+  "author": "Haoyong",
+  "description": "Opens bilibili.com videos, live rooms and b23.tv links, shows danmaku (live rooms too, as they are sent), and lists popular videos, live rooms and who you follow (the sidebar's Discover tab). Picks a Bilibili mirror that answers. Signed in (Settings › Plugins › Sign In…), what your account may watch (1080p and up) and a live room's danmaku; without, up to 480p or 720p, and Bilibili sends hardly any live danmaku. Not affiliated with Bilibili.",
+  "homepage": "https://www.bilibili.com",
+  "resolver": {
+    "sites": ["bilibili.com", "b23.tv"],
+    "command": "bilibili-resolver.exe",
+    "args": ["{url}"],
+    "timeout": 30
+  },
+  "signin": {
+    "args": ["--sign-in"],
+    "timeout": 300
+  },
+  "feeds": {
+    "args": ["--feed", "{feed}", "{cursor}"],
+    "timeout": 30,
+    "list": [
+      { "id": "popular", "title": { "en": "Popular", "de": "Beliebt", "es": "Populares", "fr": "Populaires", "ja": "人気", "ko": "인기", "pt": "Populares", "ru": "Популярное", "zh-Hans": "热门", "zh-Hant": "熱門" } },
+      { "id": "live", "title": { "en": "Live", "de": "Live", "es": "En directo", "fr": "En direct", "ja": "ライブ", "ko": "라이브", "pt": "Ao vivo", "ru": "Эфиры", "zh-Hans": "直播", "zh-Hant": "直播" } },
+      { "id": "following", "signin": true, "title": { "en": "Following", "de": "Gefolgt", "es": "Siguiendo", "fr": "Abonnements", "ja": "フォロー中", "ko": "팔로잉", "pt": "Seguindo", "ru": "Подписки", "zh-Hans": "我的关注", "zh-Hant": "我的關注" } }
+    ]
+  },
+  "live_danmaku": {
+    "args": ["--live-danmaku", "{url}"]
+  }
+}

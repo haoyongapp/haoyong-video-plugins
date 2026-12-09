@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- A community-style plugin (windows/docs/plugins.md): Douyin videos, live rooms and lists.
+       Douyin's web API wants signatures that change all the time, so this plugin never makes
+       those requests itself: a headless Microsoft Edge opens Douyin's own pages and the plugin
+       reads the answers those pages get. Not part of the app and not built with it: see pack.ps1. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>douyin</AssemblyName>
+    <RootNamespace>Douyin</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <PublishAot>true</PublishAot>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+
+  <!-- The browser and DevTools code of the Web Video plugin. -->
+  <ItemGroup>
+    <Compile Include="..\web-video\Cdp.cs" Link="Shared\Cdp.cs" />
+    <Compile Include="..\web-video\Browsers.cs" Link="Shared\Browsers.cs" />
+    <Compile Include="..\web-video\Text.cs" Link="Shared\Text.cs" />
+  </ItemGroup>
+
+</Project>

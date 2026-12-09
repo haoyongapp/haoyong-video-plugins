@@ -8,7 +8,8 @@
 2. Test it in the player: Settings › Plugins › Developer mode, then Install from File….
 3. Open a pull request. Fill in the checklist.
 4. A maintainer builds it, installs it and opens the test links you gave. If it works with the
-   current player, it is signed and its `.zip` is published in Releases.
+   current player, it is signed and its `.zip` is published on the
+   [Plugins page](https://video.haoyong.app/en/plugins/).
 
 Every new version goes through the same steps. There is no promised review time, and a
 submission can be declined.

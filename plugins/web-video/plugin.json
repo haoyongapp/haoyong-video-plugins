@@ -1,0 +1,13 @@
+{
+  "id": "web-video",
+  "name": "Web Video",
+  "version": "0.1.0",
+  "author": "Haoyong",
+  "description": "Plays the video of web pages no other plugin is for: opens the page in Microsoft Edge, out of sight with an empty profile, and finds the video it plays. Not for videos protected by DRM.",
+  "resolver": {
+    "sites": ["*"],
+    "command": "web-video.exe",
+    "args": ["{url}"],
+    "timeout": 45
+  }
+}
