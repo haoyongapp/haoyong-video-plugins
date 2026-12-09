@@ -1,0 +1,14 @@
+{
+  "id": "example",
+  "name": "Example",
+  "version": "0.1.0",
+  "author": "your name or GitHub handle",
+  "description": "Opens example.com videos. Not affiliated with example.com.",
+  "homepage": "https://github.com/haoyongapp/haoyong-video-plugins/tree/main/plugins/example",
+  "resolver": {
+    "sites": ["example.com"],
+    "command": "example-resolver.exe",
+    "args": ["{url}"],
+    "timeout": 30
+  }
+}
